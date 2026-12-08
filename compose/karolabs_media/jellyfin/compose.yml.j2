@@ -23,6 +23,7 @@ services:
     read_only: true
     tmpfs:
       - /tmp:mode=1777,noexec,nosuid,nodev
+      - /cache/transcodes:mode=1777,noexec,nosuid,nodev,size=6G
 
     ## config
     networks:
