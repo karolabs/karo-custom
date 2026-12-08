@@ -34,11 +34,11 @@ services:
       - type: bind
         source: {{ stack_vars.jellyfin.movies_media_path }}
         target: /data/media/movies
-        read_only: true
+        read_only: false # downloading subtitles
       - type: bind
         source: {{ stack_vars.jellyfin.series_media_path }}
         target: /data/media/series
-        read_only: true
+        read_only: false # downloading subtitles
       - type: volume
         source: jellyfin_data
         target: /config
