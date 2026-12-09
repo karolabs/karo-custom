@@ -37,12 +37,6 @@ services:
       - traefik.enable=true
       - traefik.http.routers.radarr.rule=Host(`{{ stack_vars.radarr.domain }}`)
       - traefik.http.services.radarr.loadbalancer.server.port=7878
-{% if stack_vars.radarr.forward_auth_enabled %}
-      ## forward auth
-      - traefik.http.routers.radarr.middlewares=tinyauth
-      - tinyauth.apps.radarr.config.domain={{ stack_vars.radarr.domain }}
-      - tinyauth.apps.radarr.oauth.groups={{ karo_compose_oidc_admin_group }}
-{% endif %}
     environment:
       - TZ={{ karo_compose_timezone }}
       - S6_READ_ONLY_ROOT=1 # inform s6 of read-only root filesystem
