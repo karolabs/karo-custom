@@ -29,15 +29,6 @@ karolabs_media_radarr_stack:
 
     </div>
 
-    ??? tip "Radarr authentication"
-
-        --8<-- "docs/snippets.md:arr_auth"
-
-            ```sh
-            # set radarr's auth to external
-            sudo sed -i 's/Forms/External/' /home/dockeruser/.local/share/docker/volumes/radarr_data/_data/config.xml
-            ```
-
     ??? tip "Radarr settings"
 
         !!! info "Show advanced"
@@ -88,6 +79,10 @@ karolabs_media_radarr_stack:
 
             - Host
                 - Application URL: `https://radarr.example.com:443/`
+
+            - Security
+                - Authentication: `OIDC` ([read more here](https://pocket-id.org/docs/client-examples/radarr))
+                - Trusted Networks: `172.18.0.254` (required for OIDC)
 
             - Logging
                 - Log level: `info`
