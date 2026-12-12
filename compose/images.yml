@@ -47,6 +47,6 @@ karolabs_sonarr_image: docker.io/linuxserver/sonarr:4.0.20.3014-ls5@sha256:c7d1d
 
 karolabs_tinyauth_image: ghcr.io/tinyauthapp/tinyauth:v5.2.0-distroless@sha256:aff752a57511f9346109b4d427c132db71dfa480138698e1f42feaf335f7cda9
 
-karolabs_traefik_image: dhi.io/traefik:3.8.1-alpine@sha256:8ba757401d0700c4b8f73574070f5556fdd7f6283b9dd9951b13eab84ccc5cb0
+karolabs_traefik_image: dhi.io/traefik:3.8.1-alpine@sha256:c1903b6e470998ee26e722d6536e1b151a9b37f64be292b04c39f1ca9c8664b3
 
 karolabs_whoami_image: docker.io/traefik/whoami:v1.12.0@sha256:c4717a8d1f0134a7444e24f881160e033991f23027c6c5a9a3f8fd22e70d1d44
