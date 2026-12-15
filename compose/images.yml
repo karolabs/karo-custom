@@ -39,7 +39,7 @@ karolabs_qbittorrent_image: docker.io/qbittorrentofficial/qbittorrent-nox:5.3.1-
 
 karolabs_qui_image: ghcr.io/autobrr/qui:v1.37.0@sha256:73e662791712a01dd1f7565b21792a406e3478f7257937e9e0bb110614cc4075
 
-karolabs_radarr_image: docker.io/linuxserver/radarr:7.0.3.10918-ls330@sha256:aadd795db4c32fd8a94afce373491d37e8030a1c876b845b5eb37f18e79b9bda
+karolabs_radarr_image: docker.io/linuxserver/radarr:7.0.3.10918-ls331@sha256:07d984c203ea7f124d7382cf8155b3a84737f2d7877447259c9d20b69702d994
 
 karolabs_seerr_image: docker.io/seerr/seerr:preview-new-oidc@sha256:2b714a6d17590b554d388d70adc6c4ea6507d9367c23eb42e4319693b55aa054
 
