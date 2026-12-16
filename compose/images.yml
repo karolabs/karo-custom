@@ -29,7 +29,7 @@ karolabs_postgres15_image: dhi.io/postgres:15.20-alpine@sha256:ebbb7c005b2320878
 
 karolabs_postgres16_image: dhi.io/postgres:16.16-alpine@sha256:a7e446f813623e776304e925f65586e2ee035c127447b15a771df671bc4254a9
 
-karolabs_postgres17_image: dhi.io/postgres:17.12-alpine@sha256:cb32557620940c3329a49b4c4438d0941c8b750de54a7c3f35e2a3c9847ba068
+karolabs_postgres17_image: dhi.io/postgres:17.12-alpine@sha256:06e5e09ad36db55604e102ecc20df37482cb8138194f1cd22021b23a4cf4f036
 
 karolabs_postgres18_image: dhi.io/postgres:18.7-alpine@sha256:3691ea7e99b6b0a0e5a576a97dfcd759fecf3638c4352fd8aba1a5502e369261
 
