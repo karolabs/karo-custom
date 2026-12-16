@@ -31,6 +31,9 @@ services:
       - type: volume
         source: pocketid_data
         target: /app/data
+      - type: volume
+        source: pocketid_cache
+        target: /app/cache
     labels:
       - traefik.enable=true
       - traefik.http.routers.pocketid.rule=Host(`{{ karo_compose_oidc_domain }}`)
@@ -59,6 +62,8 @@ networks:
 volumes:
   pocketid_data:
     name: pocketid_data
+  pocketid_cache:
+    name: pocketid_cache
 
 secrets:
   pocketid_encryption_key:
