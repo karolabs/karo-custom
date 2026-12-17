@@ -16,12 +16,13 @@ services:
     init: true
 
     ## security
-    user: 1000:1000
+    # user: 65532:65532 by default
     security_opt: ["no-new-privileges:true"]
     cap_drop: ["ALL"]
     # cap_add: []
     read_only: true
-    # tmpfs: []
+    tmpfs:
+      - /tmp:mode=1777,noexec,nosuid,nodev
 
     ## config
     networks:
@@ -31,6 +32,9 @@ services:
       - type: volume
         source: pocketid_data
         target: /app/data
+      - type: volume
+        source: pocketid_cache
+        target: /app/cache
     labels:
       - traefik.enable=true
       - traefik.http.routers.pocketid.rule=Host(`{{ karo_compose_oidc_domain }}`)
@@ -59,6 +63,8 @@ networks:
 volumes:
   pocketid_data:
     name: pocketid_data
+  pocketid_cache:
+    name: pocketid_cache
 
 secrets:
   pocketid_encryption_key:
