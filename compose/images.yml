@@ -23,7 +23,7 @@ karolabs_kaneo_image: ghcr.io/usekaneo/kaneo:2.53.0@sha256:eb007eff4e3f699556adf
 
 karolabs_ntfy_image: docker.io/binwiederhier/ntfy:v2.38.4@sha256:921f9adcb8687d2e72904519b572f7dafdcba51fc37984d0df5466c88ec15559
 
-karolabs_pocketid_image: docker.io/pocketid/pocket-id:v3.2.0@sha256:991ce5abd0f42214ae9f1d988860bcf86e3bdfec0abd9c6236fcba8e3719cba1
+karolabs_pocketid_image: docker.io/pocketid/pocket-id:v3.3.0@sha256:61e663242502fd0db1207219b3837ac08e6cfa3b82c5391b22852a5fd758aa75
 
 karolabs_postgres15_image: dhi.io/postgres:15.20-alpine@sha256:ac27bbc1518250cb489e1e29ef70c74cbb6bcf7b57614740757a6df20732afd7
 
