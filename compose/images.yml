@@ -21,7 +21,7 @@ karolabs_jellyfin_image: docker.io/jellyfin/jellyfin:12.4@sha256:fea863d0cd9ec44
 
 karolabs_kaneo_image: ghcr.io/usekaneo/kaneo:2.53.0@sha256:eb007eff4e3f699556adf9763782bda876f912844e3defa8e65a1dda1ce5622e
 
-karolabs_ntfy_image: docker.io/binwiederhier/ntfy:v2.38.4@sha256:921f9adcb8687d2e72904519b572f7dafdcba51fc37984d0df5466c88ec15559
+karolabs_ntfy_image: docker.io/binwiederhier/ntfy:v2.39.0@sha256:0d9454429e6ae94723076da75068319e9ad6a9a0d1a4cf73004ba9f21a48e16d
 
 karolabs_pocketid_image: docker.io/pocketid/pocket-id:v3.2.0@sha256:991ce5abd0f42214ae9f1d988860bcf86e3bdfec0abd9c6236fcba8e3719cba1
 
