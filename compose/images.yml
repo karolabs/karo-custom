@@ -25,7 +25,7 @@ karolabs_ntfy_image: docker.io/binwiederhier/ntfy:v2.38.4@sha256:921f9adcb8687d2
 
 karolabs_pocketid_image: docker.io/pocketid/pocket-id:v3.2.0@sha256:991ce5abd0f42214ae9f1d988860bcf86e3bdfec0abd9c6236fcba8e3719cba1
 
-karolabs_postgres15_image: dhi.io/postgres:15.20-alpine@sha256:ac27bbc1518250cb489e1e29ef70c74cbb6bcf7b57614740757a6df20732afd7
+karolabs_postgres15_image: dhi.io/postgres:15.20-alpine@sha256:df972bf6b3149da8287991f6d0ef2a977f5c96509c5c21d833ff6cb3af0d30d2
 
 karolabs_postgres16_image: dhi.io/postgres:16.16-alpine@sha256:cacd2d4a1b38c191456f607d605c5c34ea20662d5f40c500ad0093d607827f56
 
