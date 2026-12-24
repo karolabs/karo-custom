@@ -15,7 +15,7 @@ karolabs_gluetun_image: docker.io/qmcgaw/gluetun:v3.41.3@sha256:fa19cc76b2af13d5
 
 karolabs_godns_image: docker.io/timothyye/godns:v3.4.8@sha256:e0738934a67d696f405552a8e5f03ffaa759994edd29f498e8269703551a02cf
 
-karolabs_haproxy_image: dhi.io/haproxy:3.5.1@sha256:0ac1fc14138ee1685a392542f77ba3753d21953b6b1c5e46a81b8b7721bd5381
+karolabs_haproxy_image: dhi.io/haproxy:3.5.2@sha256:a66156de03ac2669b0b89179815065d75dfcf23196054447f238aaf6c08033d7
 
 karolabs_jellyfin_image: docker.io/jellyfin/jellyfin:12.4@sha256:fea863d0cd9ec445985d9c75fc6ed64e38a1d2766cf0c250a33d553f4fc1b771
 
