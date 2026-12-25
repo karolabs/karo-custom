@@ -35,7 +35,7 @@ karolabs_postgres18_image: dhi.io/postgres:18.7-alpine@sha256:d7dec92819620528ba
 
 karolabs_prowlarr_image: docker.io/linuxserver/prowlarr:3.1.0.5799-ls173@sha256:1aa1afd6c10534389d0659d61108d9a5a983dff0e7e03e39c93b53a64c2df0e0
 
-karolabs_qbittorrent_image: docker.io/qbittorrentofficial/qbittorrent-nox:5.3.1-1@sha256:e1f616788e97894585e831da5a104aa09c6d91526fd00d5d931fff047dc3d8bf
+karolabs_qbittorrent_image: docker.io/qbittorrentofficial/qbittorrent-nox:5.3.2-1@sha256:6b5e82f11632e54ac0392b666f5592cdedfe2d4372eb55a02dcf35f906a12643
 
 karolabs_qui_image: ghcr.io/autobrr/qui:v1.38.0@sha256:d982e001610d0f9ba71e77b3b60e609fa249273e4bb60dcc61711c4ecf9c392e
 
