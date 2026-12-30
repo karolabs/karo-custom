@@ -27,7 +27,7 @@ karolabs_pocketid_image: docker.io/pocketid/pocket-id:v3.2.0@sha256:991ce5abd0f4
 
 karolabs_postgres15_image: dhi.io/postgres:15.20-alpine@sha256:ac27bbc1518250cb489e1e29ef70c74cbb6bcf7b57614740757a6df20732afd7
 
-karolabs_postgres16_image: dhi.io/postgres:16.16-alpine@sha256:460d1f4f96d694cb151bb2be2e84263aabeb83ced1b40355ea8c6b4ac1cdc00d
+karolabs_postgres16_image: dhi.io/postgres:16.16-alpine@sha256:773bf4f7e5f294ccc56ff49e08d4b66eaa77aaf7bcfa7555fb8f940b5c614be9
 
 karolabs_postgres17_image: dhi.io/postgres:17.12-alpine@sha256:06e5e09ad36db55604e102ecc20df37482cb8138194f1cd22021b23a4cf4f036
 
